@@ -28,3 +28,6 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+- Phrase content lives in src/data/levels.ts as "pt|en" lines grouped by situation; a test enforces 50 phrases per level. Why: compact and easy to edit.
+- Audio uses the browser's speech synthesis with lang pt-PT (src/lib/speech.ts). Why: no backend or audio files needed.
